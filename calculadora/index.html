@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan Diego Garcia Perez</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Calculadora científica</h1>
+    </header>
+
+    <main class="calculadora">
+
+        <section class="pantalla">
+            <div id="expresion"></div>
+            <div id="resultado">0</div>
+        </section>
+
+        <section class="teclado" id="teclado">
+            <button type="button" data-valor="7">7</button>
+            <button type="button" data-valor="8">8</button>
+            <button type="button" data-valor="9">9</button>
+            <button type="button" data-valor="/">÷</button>
+
+            <button type="button" data-valor="4">4</button>
+            <button type="button" data-valor="5">5</button>
+            <button type="button" data-valor="6">6</button>
+            <button type="button" data-valor="*">×</button>
+
+            <button type="button" data-valor="1">1</button>
+            <button type="button" data-valor="2">2</button>
+            <button type="button" data-valor="3">3</button>
+            <button type="button" data-valor="-">−</button>
+
+            <button type="button" data-valor="0">0</button>
+            <button type="button" data-valor=".">.</button>
+            <button type="button" data-valor="(">(</button>
+            <button type="button" data-valor=")">)</button>
+
+            <button type="button" data-valor="+">+</button>
+            <button type="button" data-valor="%">%</button>
+            <button type="button" data-valor="sin(">sin</button>
+            <button type="button" data-valor="cos(">cos</button>
+            <button type="button" data-valor="tan(">tan</button>
+
+            <button type="button" data-valor="ln(">ln</button>
+            <button type="button" data-valor="log(">log</button>
+            <button type="button" data-valor="sqrt(">√</button>
+
+            <button type="button" data-valor="^2">x²</button>
+            <button type="button" data-valor="^">xʸ</button>
+            <button type="button" data-valor="!">n!</button>
+            <button type="button" data-accion="retroceso">⌫</button>
+            <button type="button" data-accion="limpiar">C</button>
+            <button type="button" data-accion="todo">AC</button>
+            <button type="button" data-accion="igual">=</button>
+            <button type="button" data-valor="abs(">abs</button>
+
+        </section>
+
+        <section class="historial">
+            <h2>Historial</h2>
+            <div id="listaHistorial"></div>
+        </section>
+
+    </main>
+    <script src="js/calculadora.js"></script>
+<script src="js/historial.js"></script>
+<script src="js/interfaz.js"></script>
+</body>
+
+</html>
